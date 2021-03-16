@@ -1,1 +1,2 @@
+We separate features into modules, this not only adds organization, but also allows lazy loading for the app for best performance.
 Feature Modules use Eager lazy loading (preload) so we get fast start of the app, and no delay when navigating to a feature module.
